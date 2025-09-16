@@ -1,12 +1,12 @@
 "use client";
 
 const WORDS = [
-  "Move",
-  "Stronger",
-  "No Excuses",
-  "Discipline",
-  "Unless",
-  "Energize",
+  "Focus",
+  "Growth",
+  "Confidence",
+  " Discipline ",
+  "Vision",
+  " Energy",
 ];
 
 // We render the words twice in each track to create a seamless loop.

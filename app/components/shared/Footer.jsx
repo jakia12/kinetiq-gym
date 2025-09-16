@@ -26,13 +26,32 @@ export default function Footer() {
                     </a>
                   </div>
                   <div className="footer-link-wrap">
-                    <a href="/services" className="footer-link w-inline-block">
+                    <a href="/service" className="footer-link w-inline-block">
                       <div className="footer-link-text">Services</div>
                       <div className="footer-link-text footer-link-text-hover">
                         Services
                       </div>
                     </a>
                   </div>
+                  {/* <div className="footer-link-wrap">
+                    <a href="/pricing" className="footer-link w-inline-block">
+                      <div className="footer-link-text">Pricing</div>
+                      <div className="footer-link-text footer-link-text-hover">
+                        Pricing
+                      </div>
+                    </a>
+                  </div> */}
+                  {/* <div className="footer-link-wrap">
+                    <a href="/blog" className="footer-link w-inline-block">
+                      <div className="footer-link-text">Blog</div>
+                      <div className="footer-link-text footer-link-text-hover">
+                        Blog
+                      </div>
+                    </a>
+                  </div> */}
+                </div>
+
+                <div className="nav-link-single-wrap">
                   <div className="footer-link-wrap">
                     <a href="/pricing" className="footer-link w-inline-block">
                       <div className="footer-link-text">Pricing</div>
@@ -42,36 +61,17 @@ export default function Footer() {
                     </a>
                   </div>
                   <div className="footer-link-wrap">
-                    <a href="/blog" className="footer-link w-inline-block">
-                      <div className="footer-link-text">Blog</div>
-                      <div className="footer-link-text footer-link-text-hover">
-                        Blog
-                      </div>
-                    </a>
-                  </div>
-                </div>
-
-                <div className="nav-link-single-wrap">
-                  <div className="footer-link-wrap">
-                    <a href="/contact" className="footer-link w-inline-block">
+                    <a
+                      href="/contact"
+                      className="footer-link w-inline-block"
+                    >
                       <div className="footer-link-text">Contact</div>
                       <div className="footer-link-text footer-link-text-hover">
                         Contact
                       </div>
                     </a>
                   </div>
-                  <div className="footer-link-wrap">
-                    <a
-                      href="/style-guide"
-                      className="footer-link w-inline-block"
-                    >
-                      <div className="footer-link-text">Style Guide</div>
-                      <div className="footer-link-text footer-link-text-hover">
-                        Style Guide
-                      </div>
-                    </a>
-                  </div>
-                  <div className="footer-link-wrap">
+                  {/* <div className="footer-link-wrap">
                     <a
                       href="/template-info/license"
                       className="footer-link w-inline-block"
@@ -92,7 +92,7 @@ export default function Footer() {
                         Changelog
                       </div>
                     </a>
-                  </div>
+                  </div> */}
                 </div>
               </div>
             </div>
@@ -223,18 +223,18 @@ export default function Footer() {
               className="footer-bottom-meddil-wrapper"
             >
               <div className="copyright-text">
-                ©<span className="copyright-text-mark">JymMentor</span> 2025.
+                ©<span className="copyright-text-mark">KINETIQ</span> 2025.
                 All rights reserved.
               </div>
               <div className="design-author">
                 Design by{" "}
                 <a
-                  href="https://designkuthir.com/"
+                  href="https://aptecode.com/"
                   target="_blank"
                   className="design-author-link"
                   rel="noreferrer"
                 >
-                  Designkuthir.
+                  ApteCode.
                 </a>
               </div>
             </div>
@@ -245,7 +245,7 @@ export default function Footer() {
             >
               <a href="/" className="footer-logo-wrap w-inline-block">
                 <img
-                  src="https://cdn.prod.website-files.com/68075440b629ae072b955885/680dd870d4a3798fc77d7d03_Footer%20Logo.png"
+                  src="/assets/images/logo/text.png"
                   alt=""
                   loading="lazy"
                 />

@@ -8,19 +8,19 @@ export default function Banner() {
         <div className="container">
           <div className="hero-wrapper" style={{ opacity: 1 }}>
             <div className="hero-title-wrapper">
-              <h1 className="hero-title-one">Darrell</h1>
-              <h1 className="hero-title-one-two">Steward</h1>
+              <h1 className="hero-title-one">Stanley </h1>
+              <h1 className="hero-title-one-two">Whitton</h1>
             </div>
 
             <div className="hero-content-wrap">
               <div className="hero-subtitle-wrap">
-                <h4 className="heading">Build Strength. Own It.</h4>
+                <h4 className="heading">Unlock Your Potential.</h4>
               </div>
               <div className="hero-text-wrap">
                 <p className="hero-text">
-                  Transform your body &amp; mindset with expert online coaching.
-                  Personalized training, real results, &amp; full support —
-                  wherever you are.
+                  Empowering entrepreneurs and professionals to build
+                  confidence, clarity, and unstoppable momentum in business and
+                  life.
                 </p>
               </div>
               <div className="hero-button-wrap">
@@ -32,7 +32,7 @@ export default function Banner() {
             </div>
 
             <img
-              src="https://cdn.prod.website-files.com/68075440b629ae072b955885/683d446b03ddc05fa01b91d9_Hero%20Main%20Image.png"
+              src="assets/images/homepage/hero.png"
               sizes="(max-width: 584px) 100vw, 584px"
               alt=""
               className="hero-main-image"

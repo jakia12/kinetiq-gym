@@ -7,15 +7,15 @@ export default function ServiceSection() {
         <div className="service-top-wrapper" style={{ opacity: 1 }}>
           <div className="service-title-wrap">
             <h2 className="service-title">
-              Your Fitness Journey
+              Your Growth Journey
               <br />
               <span className="service-title-mark">Starts Here</span>
             </h2>
           </div>
           <div className="service-text-wrap">
             <p className="service-text">
-              Customized fitness and personal training programs designed to fit
-              your lifestyle, goals, and schedule—helping you stay consistent.
+              Practical coaching and programs designed to sharpen your mindset,
+              scale your business, and transform your career — on your terms.
             </p>
           </div>
         </div>
@@ -33,16 +33,10 @@ export default function ServiceSection() {
                   <div className="service-single-card-content-wrapper">
                     <div className="service-card-image-wrap">
                       <img
-                        src="https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6811a60a9314ceec63b5e75c_Service%20Card%20Image%2004.png"
+                        src="assets/images/homepage/service-1.jpg"
                         loading="lazy"
                         alt=""
                         sizes="100vw"
-                        srcSet="
-                          https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6811a60a9314ceec63b5e75c_Service%20Card%20Image%2004-p-500.png 500w,
-                          https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6811a60a9314ceec63b5e75c_Service%20Card%20Image%2004-p-800.png 800w,
-                          https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6811a60a9314ceec63b5e75c_Service%20Card%20Image%2004-p-1080.png 1080w,
-                          https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6811a60a9314ceec63b5e75c_Service%20Card%20Image%2004.png 1296w
-                        "
                         className="service-card-image"
                       />
                     </div>
@@ -79,16 +73,10 @@ export default function ServiceSection() {
                   <div className="service-single-card-content-wrapper">
                     <div className="service-card-image-wrap">
                       <img
-                        src="https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6811bd5ad84a14f94c0c6c27_Service%20Card%20Image%2003.png"
+                        src="assets/images/homepage/service-2.jpg"
                         loading="lazy"
                         alt=""
                         sizes="100vw"
-                        srcSet="
-                          https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6811bd5ad84a14f94c0c6c27_Service%20Card%20Image%2003-p-500.png 500w,
-                          https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6811bd5ad84a14f94c0c6c27_Service%20Card%20Image%2003-p-800.png 800w,
-                          https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6811bd5ad84a14f94c0c6c27_Service%20Card%20Image%2003-p-1080.png 1080w,
-                          https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6811bd5ad84a14f94c0c6c27_Service%20Card%20Image%2003.png 1296w
-                        "
                         className="service-card-image"
                       />
                     </div>
@@ -125,16 +113,10 @@ export default function ServiceSection() {
                   <div className="service-single-card-content-wrapper">
                     <div className="service-card-image-wrap">
                       <img
-                        src="https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6822b56d6f11cfb9e56b390d_Card%20Image-2.png"
+                        src="assets/images/homepage/service-3.jpg"
                         loading="lazy"
                         alt=""
                         sizes="100vw"
-                        srcSet="
-                          https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6822b56d6f11cfb9e56b390d_Card%20Image-2-p-500.png 500w,
-                          https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6822b56d6f11cfb9e56b390d_Card%20Image-2-p-800.png 800w,
-                          https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6822b56d6f11cfb9e56b390d_Card%20Image-2-p-1080.png 1080w,
-                          https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6822b56d6f11cfb9e56b390d_Card%20Image-2.png 1320w
-                        "
                         className="service-card-image"
                       />
                     </div>
@@ -169,16 +151,11 @@ export default function ServiceSection() {
                   <div className="service-single-card-content-wrapper">
                     <div className="service-card-image-wrap">
                       <img
-                        src="https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6822b5304e7893c78ebfbdec_Card%20Image.png"
+                        src="assets/images/homepage/service-4.jpg"
                         loading="lazy"
                         alt=""
                         sizes="100vw"
-                        srcSet="
-                          https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6822b5304e7893c78ebfbdec_Card%20Image-p-500.png 500w,
-                          https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6822b5304e7893c78ebfbdec_Card%20Image-p-800.png 800w,
-                          https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6822b5304e7893c78ebfbdec_Card%20Image-p-1080.png 1080w,
-                          https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6822b5304e7893c78ebfbdec_Card%20Image.png 1320w
-                        "
+                        
                         className="service-card-image"
                       />
                     </div>

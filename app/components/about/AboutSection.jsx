@@ -1,18 +1,18 @@
 // components/about/AboutSection.jsx
 export default function AboutSection() {
   return (
-    <section className="about" >
+    <section className="about">
       <div className="about-container">
         <div className="about-wrapper" style={{ opacity: 1 }}>
           <div className="about-content-grid-wrap">
             <div className="about-left-wrapper">
               <div className="about-title-wrap">
-                <h3 className="about-title">
-                  Hi, I’m{" "}
-                  <span className="about-title-mark">Darrell Steward</span> —
-                  <br />
-                  trainer, coach, no-BS transformation expert. I help driven
-                  people take back their strength, energy, and focus.
+                <h3 className="about-title"> 
+                  Hi, I’m {""}
+                  <span className="about-title-mark">Stanley Whitton</span> —
+                  <br /> coach, strategist, and transformation mentor. I help
+                  ambitious individuals turn their vision into action and
+                  success.
                 </h3>
               </div>
 
@@ -79,7 +79,7 @@ export default function AboutSection() {
                                   key={`yoe-0-${i}`}
                                   className="review-count-number"
                                 >
-                                  0
+                                  2
                                 </div>
                               ))}
                             </div>
@@ -117,7 +117,7 @@ export default function AboutSection() {
                                   key={`pt-7-${i}`}
                                   className="review-count-number"
                                 >
-                                  7
+                                  5
                                 </div>
                               ))}
                             </div>
@@ -176,7 +176,7 @@ export default function AboutSection() {
             <div className="about-right-wrapper">
               <div className="about-image-wrap">
                 <img
-                  src="https://cdn.prod.website-files.com/68075440b629ae072b955885/68109209f20de5022ed34039_About%20Image%20Wrapper.png"
+                  src="assets/images/homepage/about.jpg"
                   sizes="(max-width: 840px) 100vw, 840px"
                   alt=""
                   className="about-image"

@@ -157,3 +157,94 @@
     img.decoding = "async";
   });
 })();
+
+(() => {
+  const buildDigits = (nStr) => {
+    const frag = document.createDocumentFragment();
+    for (const ch of nStr) {
+      if (/\d/.test(ch)) {
+        const col = document.createElement("span");
+        col.className = "digit-col";
+        const strip = document.createElement("span");
+        strip.className = "digit-strip";
+        // 0..9 stacked
+        for (let d = 0; d <= 9; d++) {
+          const s = document.createElement("span");
+          s.textContent = d;
+          strip.appendChild(s);
+        }
+        // remember target digit
+        col.dataset.target = ch;
+        col.appendChild(strip);
+        frag.appendChild(col);
+      } else {
+        // non-digits appear as-is (rare here)
+        const span = document.createElement("span");
+        span.textContent = ch;
+        frag.appendChild(span);
+      }
+    }
+    return frag;
+  };
+
+  const mountStat = (el) => {
+    const value = String(el.dataset.value); // "98", "10", "17", "90"
+    const suffix = el.dataset.suffix || ""; // "%", "+", "k"
+    const label = el.dataset.label || "";
+
+    const number = document.createElement("div");
+    number.className = "number";
+
+    // build columns for digits
+    number.appendChild(buildDigits(value));
+
+    // suffix
+    if (suffix) {
+      const s = document.createElement("span");
+      s.className = "suffix";
+      s.textContent = suffix;
+      number.appendChild(s);
+    }
+
+    const caption = document.createElement("div");
+    caption.className = "label";
+    caption.textContent = label;
+
+    el.innerHTML = "";
+    el.append(number, caption);
+  };
+
+  const animateCol = (col, delayIdx) => {
+    const strip = col.querySelector(".digit-strip");
+    const target = parseInt(col.dataset.target, 10);
+    const oneStep = col.getBoundingClientRect().height; // height of one digit
+    // stagger
+    strip.style.transitionDelay = `${delayIdx * 120}ms`;
+    // roll to target
+    requestAnimationFrame(() => {
+      strip.style.transform = `translateY(${-oneStep * target}px)`;
+    });
+  };
+
+  // Mount all stats
+  document.querySelectorAll("#about-stats .stat").forEach(mountStat);
+
+  // Animate on scroll into view
+  const io = new IntersectionObserver(
+    (entries, obs) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const stat = entry.target;
+        stat.classList.add("rolling");
+        const cols = stat.querySelectorAll(".digit-col");
+        cols.forEach((c, i) => animateCol(c, i));
+        obs.unobserve(stat);
+      });
+    },
+    { threshold: 0.4 }
+  );
+
+  document
+    .querySelectorAll("#about-stats .stat")
+    .forEach((el) => io.observe(el));
+})();

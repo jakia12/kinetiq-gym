@@ -116,7 +116,7 @@ export default function Process() {
           <h2 className="process-title">
             The 3-Step
             <br />
-            <span className="process-title-mark">Fitness Journey</span>
+            <span className="process-title-mark">Success Framework</span>
           </h2>
         </div>
 
@@ -132,12 +132,13 @@ export default function Process() {
                   <div className="process-left-content-wrap three">
                     <div className="process-card-title-wrap">
                       <h3 className="process-card-title process-card-title-one">
-                        Book Discovery Call
+                        Clarity Call
                       </h3>
                     </div>
                     <div className="process-card-content-wrap">
                       <p className="process-card-text process-card-text-one">
-                        Schedule your free discovery call to discuss goals,
+                        Book your free session to define where you are now and
+                        where you want to be.
                       </p>
                       <div className="process-card-number process-card-number-one">
                         1
@@ -149,12 +150,8 @@ export default function Process() {
                       className="process-card-image"
                       loading="lazy"
                       sizes="(max-width: 880px) 100vw, 880px"
-                      src="https://cdn.prod.website-files.com/68075440b629ae072b955885/6829a1caa2eed4580fac5818_Card%20Image-2.png"
-                      srcSet="
-                        https://cdn.prod.website-files.com/68075440b629ae072b955885/6829a1caa2eed4580fac5818_Card%20Image-2-p-500.png 500w,
-                        https://cdn.prod.website-files.com/68075440b629ae072b955885/6829a1caa2eed4580fac5818_Card%20Image-2-p-800.png 800w,
-                        https://cdn.prod.website-files.com/68075440b629ae072b955885/6829a1caa2eed4580fac5818_Card%20Image-2.png 880w
-                      "
+                      src="assets/images/homepage/step-1.jpg"
+                      
                       alt=""
                     />
                   </div>
@@ -170,12 +167,13 @@ export default function Process() {
                   <div className="process-left-content-wrap two">
                     <div className="process-card-title-wrap">
                       <h3 className="process-card-title">
-                        Custom Training Plan
+                        Personalized Growth Plan
                       </h3>
                     </div>
                     <div className="process-card-content-wrap">
                       <p className="process-card-text">
-                        Schedule a free consultation to discuss your objectives.
+                        We’ll design a custom roadmap built around your goals
+                        and lifestyle.
                       </p>
                       <div className="process-card-number">2</div>
                     </div>
@@ -185,12 +183,8 @@ export default function Process() {
                       className="process-card-image"
                       loading="lazy"
                       sizes="(max-width: 880px) 100vw, 880px"
-                      src="https://cdn.prod.website-files.com/68075440b629ae072b955885/6829a1c93a8ec6f18009bf6f_Card%20Image.png"
-                      srcSet="
-                        https://cdn.prod.website-files.com/68075440b629ae072b955885/6829a1c93a8ec6f18009bf6f_Card%20Image-p-500.png 500w,
-                        https://cdn.prod.website-files.com/68075440b629ae072b955885/6829a1c93a8ec6f18009bf6f_Card%20Image-p-800.png 800w,
-                        https://cdn.prod.website-files.com/68075440b629ae072b955885/6829a1c93a8ec6f18009bf6f_Card%20Image.png 880w
-                      "
+                      src="assets/images/homepage/step-2.jpg"
+                      
                       alt=""
                     />
                   </div>
@@ -206,14 +200,15 @@ export default function Process() {
                   <div className="process-left-content-wrap one">
                     <div className="process-card-title-wrap">
                       <h3 className="process-card-title">
-                        Crush
+                        Execution
                         <br />
-                        Your Goals
+                        Result
                       </h3>
                     </div>
                     <div className="process-card-content-wrap">
                       <p className="process-card-text">
-                        Book your free discovery call to talk about your goals.
+                        Work side by side with me to take consistent action and
+                        achieve measurable progress.
                       </p>
                       <div className="process-card-number">3</div>
                     </div>
@@ -223,12 +218,8 @@ export default function Process() {
                       className="process-card-image"
                       loading="lazy"
                       sizes="(max-width: 880px) 100vw, 880px"
-                      src="https://cdn.prod.website-files.com/68075440b629ae072b955885/6829a1c91d525eeeea1e9730_Card%20Image-1.png"
-                      srcSet="
-                        https://cdn.prod.website-files.com/68075440b629ae072b955885/6829a1c91d525eeeea1e9730_Card%20Image-1-p-500.png 500w,
-                        https://cdn.prod.website-files.com/68075440b629ae072b955885/6829a1c91d525eeeea1e9730_Card%20Image-1-p-800.png 800w,
-                        https://cdn.prod.website-files.com/68075440b629ae072b955885/6829a1c91d525eeeea1e9730_Card%20Image-1.png 880w
-                      "
+                      src="assets/images/homepage/step-3.jpg"
+                      
                       alt=""
                     />
                   </div>

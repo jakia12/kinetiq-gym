@@ -15,8 +15,8 @@ export default function Testimonials() {
             </div>
             <div className="testimonials-text-wrap">
               <p className="testimonials-text">
-                Real success, real results—hear inspiring transformations &amp;
-                honest stories straight from my amazing fitness clients.
+                Authentic experiences from professionals and entrepreneurs
+                who’ve transformed their careers and lives.
               </p>
             </div>
           </div>
@@ -27,7 +27,7 @@ export default function Testimonials() {
               <div className="testimonial-card-grid-wrap">
                 <div className="testimonial-card-image-wrap">
                   <img
-                    src="https://cdn.prod.website-files.com/68075440b629ae072b955885/6819e20304f353ae503b9977_Testimonial%20Card%20Image.png"
+                    src="assets/images/homepage/test-1.jpg"
                     loading="lazy"
                     alt=""
                     className="testimonial-card-image"
@@ -43,18 +43,17 @@ export default function Testimonials() {
                   </div>
                   <div className="testimonial-card-title-wrap">
                     <div className="testimonial-card-title">
-                      “TRAINING WITH JimMENTOR CHANGED MY LIFE COMPLETELY…”
+                      “TRAINING WITH KINETIQ CHANGED MY LIFE COMPLETELY…”
                     </div>
                     <p className="testimonial-card-text">
-                      I’ve gained confidence, strength, and energy I never
-                      thought possible. Every session is motivating and
-                      results-driven!
+                      Working with Stanley gave me the clarity and courage to
+                      scale my business beyond what I thought was possible.
                     </p>
                   </div>
                   <div className="testimonial-card-info-wrap">
-                    <div className="testimonial-user-name">Rachel Green</div>
+                    <div className="testimonial-user-name">Richard Lee </div>
                     <div className="testimonial-user-info-text">
-                      Corporate Executive
+                      — Tech Entrepreneur
                     </div>
                   </div>
                 </div>
@@ -66,7 +65,7 @@ export default function Testimonials() {
               <div className="testimonial-card-grid-wrap">
                 <div className="testimonial-card-image-wrap">
                   <img
-                    src="https://cdn.prod.website-files.com/68075440b629ae072b955885/6819e2031026ac6ecfed2175_Testimonial%20Card%20Image-1.png"
+                    src="assets/images/homepage/test-2.jpg"
                     loading="lazy"
                     alt=""
                     className="testimonial-card-image"
@@ -85,15 +84,14 @@ export default function Testimonials() {
                       “I NEVER THOUGHT I’D FEEL THIS CONFIDENT IN MY OWN BODY…”
                     </div>
                     <p className="testimonial-card-text">
-                      JimMentor reignited my love for movement—I&apos;ve lost
-                      weight, gained strength, energy, and unstoppable
-                      confidence.
+                      I regained confidence in my leadership and doubled my
+                      productivity in just three months.
                     </p>
                   </div>
                   <div className="testimonial-card-info-wrap">
-                    <div className="testimonial-user-name">James Parker</div>
+                    <div className="testimonial-user-name">Michael Brown</div>
                     <div className="testimonial-user-info-text">
-                      Marketing Consultant
+                      — Marketing Director
                     </div>
                   </div>
                 </div>
@@ -105,7 +103,7 @@ export default function Testimonials() {
               <div className="testimonial-card-grid-wrap">
                 <div className="testimonial-card-image-wrap">
                   <img
-                    src="https://cdn.prod.website-files.com/68075440b629ae072b955885/6819e2044a65f434882bb620_Testimonial%20Card%20Image-2.png"
+                    src="assets/images/homepage/test-3.jpg"
                     loading="lazy"
                     alt=""
                     className="testimonial-card-image"
@@ -124,14 +122,14 @@ export default function Testimonials() {
                       “TRAINING WITH JimMENTOR CHANGED THE WAY I SEE FITNESS…”
                     </div>
                     <p className="testimonial-card-text">
-                      I felt tired and stuck, but now I&apos;m strong,
-                      energized, proud, and committed to my transformation.
+                      Alex’s mentorship completely changed the way I approach
+                      challenges — I now lead with focus and impact.
                     </p>
                   </div>
                   <div className="testimonial-card-info-wrap">
-                    <div className="testimonial-user-name">Tanya Rodriguez</div>
+                    <div className="testimonial-user-name">David Klein </div>
                     <div className="testimonial-user-info-text">
-                      Busy Mom &amp; Entrepreneur
+                      — Small Business Owner
                     </div>
                   </div>
                 </div>

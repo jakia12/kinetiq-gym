@@ -74,14 +74,14 @@ export default function Header() {
                         <div className="nav-text">Service</div>
                         <div className="nav-text nav-text-hover">Service</div>
                       </Link>
-                      <Link href="/pricing" className="nav-link w-inline-block">
+                      {/* <Link href="/pricing" className="nav-link w-inline-block">
                         <div className="nav-text">Pricing</div>
                         <div className="nav-text nav-text-hover">Pricing</div>
-                      </Link>
-                      <Link href="/blog" className="nav-link w-inline-block">
+                      </Link> */}
+                      {/* <Link href="/blog" className="nav-link w-inline-block">
                         <div className="nav-text">Blog</div>
                         <div className="nav-text nav-text-hover">Blog</div>
-                      </Link>
+                      </Link> */}
                     </div>
                   </div>
                   <div className="nav-menu-right-wrap">
@@ -90,13 +90,13 @@ export default function Header() {
                       <div className="nav-text nav-text-hover">Contact</div>
                     </Link>
                     <Link
-                      href="/template-info/style-guide"
+                      href="/pricing"
                       className="nav-link w-inline-block"
                     >
-                      <div className="nav-text">Style Guide</div>
-                      <div className="nav-text nav-text-hover">Style Guide</div>
+                      <div className="nav-text">Pricing</div>
+                      <div className="nav-text nav-text-hover">Pricing</div>
                     </Link>
-                    <Link
+                    {/* <Link
                       href="/template-info/license"
                       className="nav-link w-inline-block"
                     >
@@ -109,7 +109,7 @@ export default function Header() {
                     >
                       <div className="nav-text">Changelog</div>
                       <div className="nav-text nav-text-hover">Changelog</div>
-                    </Link>
+                    </Link> */}
                   </div>
                 </div>
               </nav>

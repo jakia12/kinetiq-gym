@@ -20,17 +20,17 @@ export default function WhyUs() {
               className="why-us-left-wrapper"
             >
               <div className="why-us-item-wrap">
-                <h4 className="why-us-item-title-right">1-ON-1 TRAINING</h4>
+                <h4 className="why-us-item-title-right">Proven Mentorship</h4>
                 <p className="why-us-item-text-right">
-                  Fuel your body with meal planning, macros, and healthy habits.
+                  Guidance shaped by years of real-world experience.
                 </p>
               </div>
 
               <div className="why-us-item-wrap">
-                <h4 className="why-us-item-title-right">CERTIFIED TRAINER</h4>
+                <h4 className="why-us-item-title-right">CERTIFIED EXPERTISE</h4>
                 <p className="why-us-item-text-right">
-                  Power your performance with smart meal planning, wellness
-                  routines.
+                  Globally recognized certifications and results-driven
+                  frameworks.
                 </p>
               </div>
             </div>
@@ -66,7 +66,7 @@ export default function WhyUs() {
                   className="line-arrow-four"
                 />
                 <img
-                  src="https://cdn.prod.website-files.com/68075440b629ae072b955885/6817594199749f33dec548e4_Why%20Us%20Image.png"
+                  src="assets/images/homepage/why.jpg"
                   loading="lazy"
                   sizes="(max-width: 520px) 100vw, 520px"
                   alt=""
@@ -82,21 +82,20 @@ export default function WhyUs() {
             >
               <div className="why-us-item-wrap">
                 <h4 className="why-us-item-title-right why-us-item-title-left">
-                  NUTRITION &amp; DIET
+                  Holistic &amp; Approach
                 </h4>
                 <p className="why-us-item-text-right why-us-item-text-left">
-                  Nourish your body meal plans, macros, sustainable healthy
-                  habits.
+                  Balancing mindset, strategy, and action for lasting growth.
                 </p>
               </div>
 
               <div className="why-us-item-wrap">
                 <h4 className="why-us-item-title-right why-us-item-title-left">
-                  SUPPORTED
+                  DEDICATED SUPPORT
                 </h4>
                 <p className="why-us-item-text-right why-us-item-text-left">
-                  You’re never alone—I&apos;ll guide, support, and motivate you
-                  always.
+                  You’ll never feel stuck — I’ll guide and push you every step
+                  of the way.
                 </p>
               </div>
             </div>

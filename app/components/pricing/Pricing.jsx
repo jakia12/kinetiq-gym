@@ -7,15 +7,14 @@ export default function Pricing() {
           <div className="pricing-top-wrapper">
             <div className="pricing-title-wrap">
               <h2 className="pricing-title">
-                Pick Your
+                Find Your Fit
                 <br />
-                <span className="pricing-title-mark">Perfect Package</span>
+                <span className="pricing-title-mark"> Fuel Your Progress.</span>
               </h2>
             </div>
             <div className="pricing-text-wrap">
               <p className="pricing-text">
-                Choose the ideal package that suits your fitness goals, budget,
-                and training preferences for success.
+                Coaching options built around your goals, lifestyle, and budget.
               </p>
             </div>
           </div>
@@ -26,12 +25,12 @@ export default function Pricing() {
             <div className="pricing-single-card">
               <div className="pricing-card-top-wrapper">
                 <div className="pricing-card-title-wrap">
-                  <div className="pricing-card-title">1-On-1 Class</div>
+                  <div className="pricing-card-title">1-On-1 Coaching</div>
                 </div>
                 <div className="pricing-card-text-wrap">
                   <p className="pricing-card-text">
-                    A private, goal-oriented session offering personalized
-                    guidance, form correction, and accelerated fitness results.
+                    One-on-one coaching focused on your goals, technique, and
+                    fast results.
                   </p>
                 </div>
                 <div className="pricing-card-button-wrap">
@@ -61,31 +60,37 @@ export default function Pricing() {
                 <div className="pricing-item-wrap">
                   <div className="pricing-single-item">
                     <div className="dot"></div>
-                    <div className="price-item">Holistic coaching approach</div>
-                  </div>
-                  <div className="pricing-single-item">
-                    <div className="dot"></div>
-                    <div className="price-item">Personalized workouts</div>
-                  </div>
-                  <div className="pricing-single-item">
-                    <div className="dot"></div>
                     <div className="price-item">
-                      Data-based progress tracking
+                      Full-body training with expert guidance
                     </div>
                   </div>
                   <div className="pricing-single-item">
                     <div className="dot"></div>
-                    <div className="price-item">Real-time form correction</div>
-                  </div>
-                  <div className="pricing-single-item">
-                    <div className="dot"></div>
                     <div className="price-item">
-                      Warm-up &amp; mobility guidance
+                      Custom exercises tailored to your goals
                     </div>
                   </div>
                   <div className="pricing-single-item">
                     <div className="dot"></div>
-                    <div className="price-item">Recovery tips post-session</div>
+                    <div className="price-item">
+                      Measurable results with every session
+                    </div>
+                  </div>
+                  <div className="pricing-single-item">
+                    <div className="dot"></div>
+                    <div className="price-item">
+                      Live feedback to improve technique
+                    </div>
+                  </div>
+                  <div className="pricing-single-item">
+                    <div className="dot"></div>
+                    <div className="price-item">Prep and protect your body</div>
+                  </div>
+                  <div className="pricing-single-item">
+                    <div className="dot"></div>
+                    <div className="price-item">
+                      Support for faster recovery
+                    </div>
                   </div>
                 </div>
               </div>
@@ -95,12 +100,12 @@ export default function Pricing() {
             <div className="pricing-single-card">
               <div className="pricing-card-top-wrapper">
                 <div className="pricing-card-title-wrap">
-                  <div className="pricing-card-title">Group Class</div>
+                  <div className="pricing-card-title">Group Training</div>
                 </div>
                 <div className="pricing-card-text-wrap">
                   <p className="pricing-card-text">
-                    Boost energy and accountability in a small group designed to
-                    challenge, motivate, and grow together.
+                    Train with others in a fun, high-energy group that keeps you
+                    motivated.
                   </p>
                 </div>
                 <div className="pricing-card-button-wrap">
@@ -131,30 +136,30 @@ export default function Pricing() {
                   <div className="pricing-single-item">
                     <div className="dot"></div>
                     <div className="price-item">
-                      High-energy, coach-led sessions
+                      Dynamic workouts led by a pro
                     </div>
                   </div>
                   <div className="pricing-single-item">
                     <div className="dot"></div>
                     <div className="price-item">
-                      Exercises for all fitness levels
+                      Inclusive training for every body
+                    </div>
+                  </div>
+                  <div className="pricing-single-item">
+                    <div className="dot"></div>
+                    <div className="price-item">Supportive group vibe</div>
+                  </div>
+                  <div className="pricing-single-item">
+                    <div className="dot"></div>
+                    <div className="price-item">
+                      Balanced full-body workouts
                     </div>
                   </div>
                   <div className="pricing-single-item">
                     <div className="dot"></div>
                     <div className="price-item">
-                      Team motivation &amp; fun atmosphere
+                      Post-class recovery guidance
                     </div>
-                  </div>
-                  <div className="pricing-single-item">
-                    <div className="dot"></div>
-                    <div className="price-item">
-                      Core, strength &amp; cardio focused
-                    </div>
-                  </div>
-                  <div className="pricing-single-item">
-                    <div className="dot"></div>
-                    <div className="price-item">Recovery tips post-session</div>
                   </div>
                 </div>
               </div>
@@ -168,8 +173,8 @@ export default function Pricing() {
                 </div>
                 <div className="pricing-card-text-wrap">
                   <p className="pricing-card-text">
-                    Train on your schedule with a custom 8-week plan tailored to
-                    your body, lifestyle, goals, and progress tracking.
+                    A flexible 8-week plan built for your goals, schedule, and
+                    progress.
                   </p>
                 </div>
                 <div className="pricing-card-button-wrap">
@@ -199,30 +204,28 @@ export default function Pricing() {
                 <div className="pricing-item-wrap">
                   <div className="pricing-single-item">
                     <div className="dot"></div>
+                    <div className="price-item">Tailored training roadmap</div>
+                  </div>
+                  <div className="pricing-single-item">
+                    <div className="dot"></div>
                     <div className="price-item">
-                      Fully personalized 8-week plan
+                      Easy access anytime, anywhere
                     </div>
                   </div>
                   <div className="pricing-single-item">
                     <div className="dot"></div>
-                    <div className="price-item">Delivered via mobile app</div>
+                    <div className="price-item">Ongoing support and tweaks</div>
                   </div>
                   <div className="pricing-single-item">
                     <div className="dot"></div>
                     <div className="price-item">
-                      Weekly check-ins &amp; adjustments
+                      Lifestyle guidance beyond workouts
                     </div>
                   </div>
                   <div className="pricing-single-item">
                     <div className="dot"></div>
                     <div className="price-item">
-                      Nutrition tips &amp; habit-building tools
-                    </div>
-                  </div>
-                  <div className="pricing-single-item">
-                    <div className="dot"></div>
-                    <div className="price-item">
-                      Access to private client portal
+                      Exclusive tools and resources
                     </div>
                   </div>
                 </div>
