@@ -85,16 +85,13 @@ export default function Header() {
                     </div>
                   </div>
                   <div className="nav-menu-right-wrap">
+                    <Link href="/pricing" className="nav-link w-inline-block">
+                      <div className="nav-text">Pricing</div>
+                      <div className="nav-text nav-text-hover">Pricing</div>
+                    </Link>
                     <Link href="/contact" className="nav-link w-inline-block">
                       <div className="nav-text">Contact</div>
                       <div className="nav-text nav-text-hover">Contact</div>
-                    </Link>
-                    <Link
-                      href="/pricing"
-                      className="nav-link w-inline-block"
-                    >
-                      <div className="nav-text">Pricing</div>
-                      <div className="nav-text nav-text-hover">Pricing</div>
                     </Link>
                     {/* <Link
                       href="/template-info/license"

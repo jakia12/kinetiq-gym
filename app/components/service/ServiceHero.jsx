@@ -57,22 +57,16 @@ export default function ServiceHero() {
                 <div role="list" className="service-card-grid-wrap w-dyn-items">
                   <div role="listitem" className="w-dyn-item">
                     <a
-                      href="/services/fitness-assessments"
+                      href="!#"
                       className="service-card w-inline-block"
                     >
                       <div className="service-single-card-content-wrapper">
                         <div className="service-card-image-wrap">
                           <img
-                            src="https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6822b5304e7893c78ebfbdec_Card%20Image.png"
+                            src="/assets/images/service/1.jpg"
                             loading="lazy"
                             alt=""
                             sizes="100vw"
-                            srcSet="
-                              https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6822b5304e7893c78ebfbdec_Card%20Image-p-500.png 500w,
-                              https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6822b5304e7893c78ebfbdec_Card%20Image-p-800.png 800w,
-                              https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6822b5304e7893c78ebfbdec_Card%20Image-p-1080.png 1080w,
-                              https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6822b5304e7893c78ebfbdec_Card%20Image.png 1320w
-                            "
                             className="service-card-image"
                           />
                         </div>
@@ -106,22 +100,16 @@ export default function ServiceHero() {
                 <div role="list" className="service-card-grid-wrap w-dyn-items">
                   <div role="listitem" className="w-dyn-item">
                     <a
-                      href="/services/workout-plans"
+                      href="!#"
                       className="service-card w-inline-block"
                     >
                       <div className="service-single-card-content-wrapper">
                         <div className="service-card-image-wrap">
                           <img
-                            src="https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6822b56d6f11cfb9e56b390d_Card%20Image-2.png"
+                            src="/assets/images/service/2.jpg"
                             loading="lazy"
                             alt=""
                             sizes="100vw"
-                            srcSet="
-                              https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6822b56d6f11cfb9e56b390d_Card%20Image-2-p-500.png 500w,
-                              https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6822b56d6f11cfb9e56b390d_Card%20Image-2-p-800.png 800w,
-                              https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6822b56d6f11cfb9e56b390d_Card%20Image-2-p-1080.png 1080w,
-                              https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6822b56d6f11cfb9e56b390d_Card%20Image-2.png 1296w
-                            "
                             className="service-card-image"
                           />
                         </div>
@@ -155,22 +143,16 @@ export default function ServiceHero() {
                 <div role="list" className="service-card-grid-wrap w-dyn-items">
                   <div role="listitem" className="w-dyn-item">
                     <a
-                      href="/services/1-on-1-classes"
+                      href="!#"
                       className="service-card w-inline-block"
                     >
                       <div className="service-single-card-content-wrapper">
                         <div className="service-card-image-wrap">
                           <img
-                            src="https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6811a60a9314ceec63b5e75c_Service%20Card%20Image%2004.png"
+                            src="/assets/images/service/3.jpg"
                             loading="lazy"
                             alt=""
                             sizes="100vw"
-                            srcSet="
-                              https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6811a60a9314ceec63b5e75c_Service%20Card%20Image%2004-p-500.png 500w,
-                              https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6811a60a9314ceec63b5e75c_Service%20Card%20Image%2004-p-800.png 800w,
-                              https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6811a60a9314ceec63b5e75c_Service%20Card%20Image%2004-p-1080.png 1080w,
-                              https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6811a60a9314ceec63b5e75c_Service%20Card%20Image%2004.png 1296w
-                            "
                             className="service-card-image"
                           />
                         </div>
@@ -203,22 +185,16 @@ export default function ServiceHero() {
                 <div role="list" className="service-card-grid-wrap w-dyn-items">
                   <div role="listitem" className="w-dyn-item">
                     <a
-                      href="/services/group-bootcamps"
+                      href="!#"
                       className="service-card w-inline-block"
                     >
                       <div className="service-single-card-content-wrapper">
                         <div className="service-card-image-wrap">
                           <img
-                            src="https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6811bd5ad84a14f94c0c6c27_Service%20Card%20Image%2003.png"
+                            src="/assets/images/service/4.jpg"
                             loading="lazy"
                             alt=""
                             sizes="100vw"
-                            srcSet="
-                              https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6811bd5ad84a14f94c0c6c27_Service%20Card%20Image%2003-p-500.png 500w,
-                              https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6811bd5ad84a14f94c0c6c27_Service%20Card%20Image%2003-p-800.png 800w,
-                              https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6811bd5ad84a14f94c0c6c27_Service%20Card%20Image%2003-p-1080.png 1080w,
-                              https://cdn.prod.website-files.com/6811a5c5c9585f180e902a76/6811bd5ad84a14f94c0c6c27_Service%20Card%20Image%2003.png 1296w
-                            "
                             className="service-card-image"
                           />
                         </div>

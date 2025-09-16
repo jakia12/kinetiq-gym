@@ -4,17 +4,17 @@ import { useEffect, useRef } from "react";
 
 // Exact assets from your Webflow export
 const ROW1 = [
-  "https://cdn.prod.website-files.com/68075440b629ae072b955885/681c9b24dd864409373106b5_About%20Hero%20Item%20Image.png",
-  "https://cdn.prod.website-files.com/68075440b629ae072b955885/681c9b2413a1f48b2d170ea4_About%20Hero%20Item%20Image-1.png",
-  "https://cdn.prod.website-files.com/68075440b629ae072b955885/681c9b24e079d82e2fd58234_About%20Hero%20Item%20Image-2.png",
-  "https://cdn.prod.website-files.com/68075440b629ae072b955885/681c9b24e216945ef2075986_About%20Hero%20Item%20Image-3.png",
+  "/assets/images/about/one.jpg",
+  "/assets/images/about/two.jpg",
+  "/assets/images/about/three.jpg",
+  "/assets/images/about/four.jpg",
 ];
 
 const ROW2 = [
-  "https://cdn.prod.website-files.com/68075440b629ae072b955885/681c9b249c4420e020b2c098_About%20Hero%20Item%20Image-4.png",
-  "https://cdn.prod.website-files.com/68075440b629ae072b955885/681c9b25174454af7d5f5e4a_About%20Hero%20Item%20Image-5.png",
-  "https://cdn.prod.website-files.com/68075440b629ae072b955885/681c9b2537ccd2dc67dd45db_About%20Hero%20Item%20Image-6.png",
-  "https://cdn.prod.website-files.com/68075440b629ae072b955885/681c9b25fe6dad76fd6baab6_About%20Hero%20Item%20Image-7.png",
+  "/assets/images/about/five.jpg",
+  "/assets/images/about/six.jpg",
+  "/assets/images/about/seven.jpg",
+  "/assets/images/about/eight.jpg",
 ];
 
 export default function AboutHero() {

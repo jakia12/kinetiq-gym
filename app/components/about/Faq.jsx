@@ -88,11 +88,8 @@ export default function FAQ() {
                 className="faq-section-image"
                 loading="lazy"
                 sizes="(max-width: 697px) 100vw, 697px"
-                src="https://cdn.prod.website-files.com/68075440b629ae072b955885/68206dd50d3ecb2163078bc2_FAQ%20Image.png"
-                srcSet="
-                  https://cdn.prod.website-files.com/68075440b629ae072b955885/68206dd50d3ecb2163078bc2_FAQ%20Image-p-500.png 500w,
-                  https://cdn.prod.website-files.com/68075440b629ae072b955885/68206dd50d3ecb2163078bc2_FAQ%20Image.png 697w
-                "
+                src="/assets/images/about/faq.png"
+                
                 alt=""
               />
             </div>
